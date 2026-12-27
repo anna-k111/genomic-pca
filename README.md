@@ -54,7 +54,7 @@ small, variance spread evenly across 995 individuals would mean each component w
 
 ## Locating the sex signal
 
-The PC3 loadings are concentrated almost entirely in positions 9610-10101. 
+The PC3 loadings are significantly concentrated in positions 9610-10101. 
 Removing these ~490 columns and re-running PCA on a clipped matrix resulted in sex predictions 
 dropping from 98.9% to 48.3% i.e. random guessing. The new PC3 was highly correlated with the original PC4 and separates LWK (Kenya)
 the only East African population in the data from the West African ones.
@@ -73,7 +73,7 @@ These scores should be viewed relative to the following baselines:
 Uniform random guessing acros seven populations: 14%
 Always guessing the largest population (YRI, 182 of 995): 18%
 
-So three PCs carrying about 1.38% of the variance can correctly identify one of seven populations approximately 70% of the time.
+So three PCs carrying about 1.37% of the variance can correctly identify one of seven populations approximately 70% of the time.
 
 Across populations, accuracy was uneven with MSL being the only correctly identified population by all three models. 
 Nearest centroid and LDA had similar results when it came to incorrectly classifying populations as shown in the table below.
